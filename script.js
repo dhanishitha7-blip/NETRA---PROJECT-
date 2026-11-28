@@ -20,6 +20,12 @@ const rovers = [
         distance: 2.8 }];
         let selectedRover = rover[0];
         let historyData = [];
-        
+        function renderFleet() {
+            const body = document.getElementById("fleet-body");
+            const search = document.getElementById("rover-search").ariaValueMax.toLowerCase();
+            if(!body)return;
+            body.innerHTML = "";
+        }
+
         
 
