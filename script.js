@@ -49,6 +49,3 @@ if(clock)
 }
 updateclock();
 setInterval(updateclock,1000);
-
-        
-
